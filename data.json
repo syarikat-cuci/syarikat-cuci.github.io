@@ -1,7 +1,8 @@
 {
-"updated": "2026-12-18T00:58:00+08:00",
+"updated": "2026-12-18T01:05:00+08:00",
 "from": "2026-12-17",
 "days": 7,
+"notes": [{"n":"CIMB","zh":"CIMB Clicks 网页版暂停转账、付账单、付贷款和信用卡（16/12 起，直到另行通知），请改用 CIMB OCTO App。","en":"CIMB Clicks web: transfers, bill, loan and card payments are unavailable (since 16/12, until further notice). Please use the CIMB OCTO App."}],
 "banks": [
 {"n":"Rakyat Biz (i-bizRAKYAT)","g":"biz","ev":[]},
 {"n":"RHB Reflex","g":"biz","ev":[]},
