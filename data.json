@@ -1,5 +1,5 @@
 {
-"updated": "2026-12-18T00:30:00+08:00",
+"updated": "2026-12-18T00:50:00+08:00",
 "from": "2026-12-17",
 "days": 7,
 "banks": [
@@ -24,7 +24,7 @@
 {"n":"Bank Islam","g":"bank","ev":[]},
 {"n":"Bank Rakyat","g":"bank","ev":[]},
 {"n":"BSN","g":"bank","ev":[]},
-{"n":"Affin","g":"bank","ev":[]},
+{"n":"Affin","g":"bank","ev":[["2026-12-18T00:00:00+08:00","2026-12-18T04:00:00+08:00","DuitNow 停"]]},
 {"n":"Alliance","g":"bank","ev":[]},
 {"n":"Agrobank","g":"bank","ev":[]},
 {"n":"Bank Muamalat","g":"bank","ev":[["2026-12-19T00:00:00+08:00","2026-12-19T06:00:00+08:00","i-Muamalat 停"]]},
