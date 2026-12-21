@@ -1,15 +1,18 @@
 {
-"updated": "2026-12-21T23:30:00+08:00",
+"updated": "2026-12-22T00:20:00+08:00",
 "from": "2026-12-21",
 "days": 7,
 "notes": [
 {"n":"Bank Muamalat","zh":"i-Muamalat 网银和 App 暂时每天只开 6:00am–11:59pm（每晚 12am–6am 停），直到另行通知","en":"i-Muamalat online portal and app are temporarily available only 6:00am–11:59pm daily (down 12am–6am) until further notice"},
 {"n":"RHB Reflex","zh":"RHB Reflex 暂时只在周一至周五 7:00am–7:00pm 开放（周末和公共假期全天停）","en":"RHB Reflex is temporarily available only Monday–Friday 7:00am–7:00pm (closed on weekends and public holidays)"},
 {"n":"Bank Islam","zh":"Bank Islam 的 BIMB Web 和 BIMB Mobile 暂时用不了，不能转账（直到另行通知）；ATM、Debit-i 和 Credit-i 卡照常可以用","en":"Bank Islam BIMB Web and BIMB Mobile are temporarily unavailable for transactions (until further notice); ATMs, Debit-i and Credit-i cards still work"},
-{"n":"Alliance BizSmart","zh":"Alliance BizSmart 和 allianceonline App 暂时用不了（还没有公布恢复时间）","en":"Alliance BizSmart and the allianceonline mobile app are temporarily unavailable (no restoration time announced yet)"}
+{"n":"Alliance BizSmart","zh":"Alliance BizSmart 和 allianceonline App 暂时用不了（还没有公布恢复时间）","en":"Alliance BizSmart and the allianceonline mobile app are temporarily unavailable (no restoration time announced yet)"},
+{"n":"Standard Chartered","zh":"Standard Chartered 网银正在逐步恢复，部分服务可以用；SC Mobile App 暂时用不了（只可以用 SC Mobile Key 批准交易）","en":"Standard Chartered Online Banking is being progressively restored with selected services available; SC Mobile is temporarily unavailable (except transaction approvals via SC Mobile Key)"},
+{"n":"Agrobank","zh":"AGRONet 网银（个人）显示维修中，暂时进不去（22/12 12am 起，没有公布恢复时间）","en":"AGRONet retail internet banking shows a maintenance page and cannot be accessed (since 22/12 12am, no restoration time announced)"},
+{"n":"AGRONetBIZ","zh":"AGRONetBIZ 商业网银显示维修中，暂时进不去（22/12 12am 起，没有公布恢复时间）","en":"AGRONetBIZ business internet banking shows a maintenance page and cannot be accessed (since 22/12 12am, no restoration time announced)"}
 ],
 "status": [
-{"r":"Maybank / MAE","p":"Maybank2u","s":"ok","zh":"正常","en":"OK"},
+{"r":"Maybank / MAE","p":"Maybank2u","s":"warn","zh":"可以登录；网页转账（DuitNow / IBG / Maybank 转账）暂停，请用 MAE App","en":"Login works; transfers (DuitNow / IBG / Maybank) paused on web, use MAE app"},
 {"r":"CIMB","p":"CIMB Clicks","s":"ok","zh":"正常","en":"OK"},
 {"r":"CIMB BizChannel","p":"CIMB OCTO Biz / BizChannel","s":"ok","zh":"正常","en":"OK"},
 {"r":"Public Bank","p":"PBe / MyPB","s":"ok","zh":"正常","en":"OK"},
@@ -20,7 +23,7 @@
 {"r":"UOB","p":"UOB Internet Banking","s":"ok","zh":"正常","en":"OK"},
 {"r":"OCBC","p":"OCBC Online Banking","s":"ok","zh":"正常","en":"OK"},
 {"r":"HSBC","p":"HSBC Online Banking","s":"ok","zh":"正常","en":"OK"},
-{"r":"Standard Chartered","p":"SC Online Banking","s":"warn","zh":"可以登录，部分功能暂时受限","en":"Login works, some features temporarily limited"},
+{"r":"Standard Chartered","p":"SC Online Banking","s":"warn","zh":"网银部分功能可用；SC Mobile 暂时用不了","en":"Online Banking partly available; SC Mobile temporarily unavailable"},
 {"r":"Bank Islam","p":"BIMB Web","s":"bad","zh":"进不去（16/12 起）","en":"Down (since 16/12)"},
 {"r":"Bank Rakyat","p":"iRakyat","s":"ok","zh":"正常","en":"OK"},
 {"r":"Rakyat Biz (i-bizRAKYAT)","p":"i-bizRAKYAT","s":"ok","zh":"正常","en":"OK"},
@@ -30,8 +33,8 @@
 {"r":"AFFINMAX","p":"AFFINMAX","s":"ok","zh":"正常","en":"OK"},
 {"r":"Alliance","p":"allianceonline","s":"unk","zh":"网页未能确认；App 据报暂时有问题","en":"Web not confirmed; app reported disrupted"},
 {"r":"Alliance BizSmart","p":"Alliance BizSmart","s":"bad","zh":"维修中，进不去","en":"Under maintenance, down"},
-{"r":"Agrobank","p":"AGRONet","s":"ok","zh":"正常","en":"OK"},
-{"r":"AGRONetBIZ","p":"AGRONetBIZ","s":"ok","zh":"正常","en":"OK"},
+{"r":"Agrobank","p":"AGRONet","s":"bad","zh":"维修中，进不去（22/12 12am 起）","en":"Under maintenance, down (since 22/12 12am)"},
+{"r":"AGRONetBIZ","p":"AGRONetBIZ","s":"bad","zh":"维修中，进不去（22/12 12am 起）","en":"Under maintenance, down (since 22/12 12am)"},
 {"r":"Bank Muamalat","p":"i-Muamalat","s":"bad","zh":"维修中，进不去（21/12 晚上）","en":"Under maintenance, down (21/12 night)"},
 {"r":"iBiz Muamalat","p":"iBiz Muamalat","s":"ok","zh":"正常","en":"OK"},
 {"r":"MBSB","p":"MBSB Corporate (DTB)","s":"unk","zh":"网站拒绝访问，未能确认","en":"Site refused access, not confirmed"}
