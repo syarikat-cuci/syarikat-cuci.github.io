@@ -1,12 +1,12 @@
 {
-"updated": "2026-12-21T21:57:00+08:00",
+"updated": "2026-12-21T22:08:00+08:00",
 "from": "2026-12-21",
 "days": 7,
 "notes": [
 {"n":"Bank Muamalat","zh":"i-Muamalat 网银和 App 暂时每天只开 6:00am–11:59pm（每晚 12am–6am 停），直到另行通知","en":"i-Muamalat online portal and app are temporarily available only 6:00am–11:59pm daily (down 12am–6am) until further notice"},
 {"n":"RHB Reflex","zh":"RHB Reflex 暂时只在周一至周五 7:00am–7:00pm 开放（周末和公共假期全天停）","en":"RHB Reflex is temporarily available only Monday–Friday 7:00am–7:00pm (closed on weekends and public holidays)"},
 {"n":"Bank Islam","zh":"Bank Islam 的 BIMB Web 和 BIMB Mobile 暂时用不了，不能转账（直到另行通知）；ATM、Debit-i 和 Credit-i 卡照常可以用","en":"Bank Islam BIMB Web and BIMB Mobile are temporarily unavailable for transactions (until further notice); ATMs, Debit-i and Credit-i cards still work"},
-{"n":"Alliance BizSmart","zh":"Alliance BizSmart 网站正在维修，暂时进不去（还没有公布恢复时间）","en":"Alliance BizSmart website is under maintenance and cannot be accessed for now (no restoration time announced yet)"}
+{"n":"Alliance BizSmart","zh":"Alliance BizSmart 和 allianceonline App 暂时用不了（还没有公布恢复时间）","en":"Alliance BizSmart and the allianceonline mobile app are temporarily unavailable (no restoration time announced yet)"}
 ],
 "banks": [
 {"n":"Rakyat Biz (i-bizRAKYAT)","g":"biz","ev":[["2026-12-22T01:00:00+08:00","2026-12-22T06:00:00+08:00","i-bizRAKYAT 停"]]},
@@ -26,13 +26,13 @@
 {"n":"UOB","g":"bank","ev":[]},
 {"n":"OCBC","g":"bank","ev":[["2026-12-27T02:00:00+08:00","2026-12-27T08:00:00+08:00","OCBC Online / DuitNow 停"]]},
 {"n":"HSBC","g":"bank","ev":[]},
-{"n":"Standard Chartered","g":"bank","ev":[]},
+{"n":"Standard Chartered","g":"bank","ev":[["2026-12-23T01:00:00+08:00","2026-12-23T06:00:00+08:00","SC Online / SC Mobile 停"],["2026-12-26T01:00:00+08:00","2026-12-26T06:00:00+08:00","SC Online / SC Mobile 停"],["2026-12-27T00:00:00+08:00","2026-12-27T08:00:00+08:00","SC Online / SC Mobile 停"]]},
 {"n":"Bank Islam","g":"bank","ev":[]},
 {"n":"Bank Rakyat","g":"bank","ev":[]},
 {"n":"BSN","g":"bank","ev":[]},
 {"n":"Affin","g":"bank","ev":[]},
 {"n":"Alliance","g":"bank","ev":[]},
-{"n":"Agrobank","g":"bank","ev":[]},
+{"n":"Agrobank","g":"bank","ev":[["2026-12-23T22:00:00+08:00","2026-12-24T02:00:00+08:00","AGRONet / ATM / Debit 停"]]},
 {"n":"Bank Muamalat","g":"bank","ev":[]},
 {"n":"MBSB","g":"bank","ev":[]},
 {"n":"GXBank","g":"digital","ev":[]},
