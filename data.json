@@ -1,5 +1,5 @@
 {
-"updated": "2027-01-01T21:30:54+08:00",
+"updated": "2027-01-01T23:25:44+08:00",
 "from": "2027-01-01",
 "days": 7,
 "notes": [
@@ -39,10 +39,10 @@
 {"r":"Bank Rakyat","p":"iRakyat","s":"warn","zh":"现在可以用；每天 12am–6am 停（到 14/1）","en":"Working now; down 12am–6am daily (until 14/1)"},
 {"r":"Rakyat Biz (i-bizRAKYAT)","p":"i-bizRAKYAT","s":"warn","zh":"现在可以用；每天 12am–6am 停（到 14/1）","en":"Working now; down 12am–6am daily (until 14/1)"},
 {"r":"BSN","p":"myBSN","s":"bad","zh":"网页进不去（28/12 起，到 4/1），请用 myBSN App","en":"Web down (28/12 to 4/1), use myBSN app"},
-{"r":"BSNeBiz","p":"BSNeBiz","s":"bad","zh":"网页现在进不去，周一 4/1 8am 开；只在周一至周五 8am–8pm 开放（公共假期停），App 正常","en":"Web down now, opens Mon 4/1 8am; open Mon–Fri 8am–8pm only (closed on public holidays), app OK"},
+{"r":"BSNeBiz","p":"BSNeBiz","s":"warn","zh":"登录页现在打得开，但公告说网页只在周一至周五 8am–8pm 开放（公共假期停，到 4/1）；App 正常","en":"Login page opens now, but notice says web is open Mon–Fri 8am–8pm only (closed on public holidays, until 4/1); app OK"},
 {"r":"Affin","p":"AffinAlways","s":"bad","zh":"网页进不去（24/12 起，到 4/1 6am），请用 AffinAlwaysX App","en":"Web down (24/12 to 4/1 6am), use AffinAlwaysX app"},
 {"r":"AFFINMAX","p":"AFFINMAX","s":"bad","zh":"网页进不去（24/12 起，到 4/1 6am），请用 AFFINMAX App","en":"Web down (24/12 to 4/1 6am), use AFFINMAX app"},
-{"r":"Alliance","p":"allianceonline","s":"unk","zh":"未能直接确认；公告：网页和 App 每天只开 7am–10pm，部分服务未恢复","en":"Not confirmed directly; notice: web & app open 7am–10pm daily only, some services not restored"},
+{"r":"Alliance","p":"allianceonline","s":"bad","zh":"现在进不去，明天 7am 开；网页和 App 每天只开 7am–10pm，部分服务未恢复","en":"Down now, opens 7am tomorrow; web & app open 7am–10pm daily only, some services not restored"},
 {"r":"Alliance BizSmart","p":"Alliance BizSmart","s":"bad","zh":"现在进不去，周一 4/1 7am 开；只在周一至周五 7am–7pm 开放（公共假期停）","en":"Down now, opens Mon 4/1 7am; open Mon–Fri 7am–7pm only (closed on public holidays)"},
 {"r":"Agrobank","p":"AGRONet","s":"warn","zh":"现在可以用；每天 12am–6am 停","en":"Working now; down 12am–6am daily"},
 {"r":"AGRONetBIZ","p":"AGRONetBIZ","s":"warn","zh":"现在可以用；每天 12am–6am 停","en":"Working now; down 12am–6am daily"},
